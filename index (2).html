@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre Le Savoir Faire CSF | Structure Privée de Formation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+        [dir="rtl"] body, [dir="rtl"] {
+            font-family: 'Cairo', 'Poppins', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0b3b75 0%, #1659a8 60%, #1e73be 100%);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgba(11, 59, 117, 0.12), 0 8px 10px -6px rgba(11, 59, 117, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Top Contact Bar -->
+    <div class="bg-[#082c58] text-white text-xs md:text-sm py-2 px-4 border-b border-blue-800/60">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="tel:+21653996806" class="hover:text-amber-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-amber-400"></i>
+                    <span dir="ltr">53.996.806</span>
+                </a>
+                <a href="mailto:contact@savoirfaire.tn" class="hover:text-amber-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-amber-400"></i>
+                    <span>contact@savoirfaire.tn</span>
+                </a>
+                <span class="hidden md:flex items-center gap-1.5 text-blue-200">
+                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                    <span data-i18n="top_address">Résidence Golf Soukra - La Soukra</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="bg-blue-900/80 border border-blue-700 px-2.5 py-0.5 rounded text-amber-300 font-semibold">
+                    N° Agrément: 12-945-25
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand & Custom SVG Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-14 h-14 flex-shrink-0">
+                        <svg viewBox="0 0 220 220" class="w-full h-full drop-shadow-sm" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Wreath Left -->
+                            <g fill="#75bde0">
+                                <path d="M95,185 C55,170 30,130 35,80 C38,55 48,35 60,22 C53,45 48,70 50,95 C52,135 72,165 105,180 Z"/>
+                                <ellipse cx="45" cy="42" rx="12" ry="5" transform="rotate(-35 45 42)"/>
+                                <ellipse cx="36" cy="65" rx="13" ry="5" transform="rotate(-20 36 65)"/>
+                                <ellipse cx="32" cy="90" rx="13" ry="5" transform="rotate(-5 32 90)"/>
+                                <ellipse cx="35" cy="115" rx="13" ry="5" transform="rotate(15 35 115)"/>
+                                <ellipse cx="44" cy="140" rx="13" ry="5" transform="rotate(35 44 140)"/>
+                                <ellipse cx="60" cy="162" rx="13" ry="5" transform="rotate(50 60 162)"/>
+                                <ellipse cx="82" cy="178" rx="13" ry="5" transform="rotate(65 82 178)"/>
+                            </g>
+                            <!-- Wreath Right -->
+                            <g fill="#75bde0">
+                                <path d="M125,185 C165,170 190,130 185,80 C182,55 172,35 160,22 C167,45 172,70 170,95 C168,135 148,165 115,180 Z"/>
+                                <ellipse cx="175" cy="42" rx="12" ry="5" transform="rotate(35 175 42)"/>
+                                <ellipse cx="184" cy="65" rx="13" ry="5" transform="rotate(20 184 65)"/>
+                                <ellipse cx="188" cy="90" rx="13" ry="5" transform="rotate(5 188 90)"/>
+                                <ellipse cx="185" cy="115" rx="13" ry="5" transform="rotate(-15 185 115)"/>
+                                <ellipse cx="176" cy="140" rx="13" ry="5" transform="rotate(-35 176 140)"/>
+                                <ellipse cx="160" cy="162" rx="13" ry="5" transform="rotate(-50 160 162)"/>
+                                <ellipse cx="138" cy="178" rx="13" ry="5" transform="rotate(-65 138 178)"/>
+                            </g>
+                            <!-- Graduation Cap -->
+                            <polygon points="110,18 152,32 110,44 68,32" fill="#f59e0b"/>
+                            <path d="M88,38 L88,50 C88,50 110,56 132,50 L132,38" fill="#f59e0b"/>
+                            <line x1="146" y1="34" x2="146" y2="56" stroke="#f59e0b" stroke-width="2.5"/>
+                            <!-- Open Book -->
+                            <path d="M72,66 Q91,60 110,70 Q129,60 148,66 L152,96 Q131,88 110,98 Q89,88 68,96 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+                            <path d="M110,70 L110,98" stroke="#94a3b8" stroke-width="2"/>
+                            <path d="M68,96 Q89,88 110,101 Q131,88 152,96" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+                            <!-- CSF Text -->
+                            <text x="110" y="134" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="38" fill="#0b4a99">CSF</text>
+                            <!-- 3 Gold Stars -->
+                            <polygon points="110,142 113,149 120,149 114,154 116,161 110,157 104,161 106,154 100,149 107,149" fill="#f59e0b"/>
+                            <polygon points="84,137 86,142 91,142 87,145 88,150 84,147 80,150 81,145 77,142 82,142" fill="#f59e0b"/>
+                            <polygon points="136,137 138,142 143,142 139,145 140,150 136,147 132,150 133,145 129,142 134,142" fill="#f59e0b"/>
+                            <!-- License Number -->
+                            <text x="110" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#0b4a99">12-945-25</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-extrabold text-lg md:text-xl text-[#0b3b75] leading-tight tracking-tight">LE SAVOIR FAIRE CSF</span>
+                        <span class="block text-xs font-semibold text-amber-600" data-i18n="brand_subtitle">Structure Privée de Formation</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-7 font-medium text-sm text-slate-700">
+                    <a href="#accueil" class="hover:text-[#0b3b75] transition" data-i18n="nav_home">Accueil</a>
+                    <a href="#formations" class="hover:text-[#0b3b75] transition" data-i18n="nav_courses">Formations</a>
+                    <a href="#avantages" class="hover:text-[#0b3b75] transition" data-i18n="nav_about">Pourquoi CSF ?</a>
+                    <a href="#inscription" class="hover:text-[#0b3b75] transition" data-i18n="nav_register">Pré-inscription</a>
+                    <a href="#contact" class="hover:text-[#0b3b75] transition" data-i18n="nav_contact">Contact</a>
+                </div>
+
+                <!-- Actions: Language Switcher & Registrations Modal -->
+                <div class="flex items-center gap-2.5">
+                    <button onclick="openAdminModal()" class="relative bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-2 rounded-lg text-xs font-semibold transition flex items-center gap-1.5" title="Voir les demandes d'inscription">
+                        <i class="fa-solid fa-users text-[#0b3b75]"></i>
+                        <span class="hidden sm:inline" data-i18n="btn_registrations">Inscriptions</span>
+                        <span id="reg-count" class="bg-amber-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">0</span>
+                    </button>
+
+                    <button onclick="toggleLanguage()" id="lang-btn" class="bg-[#0b3b75] hover:bg-blue-800 text-white px-3.5 py-2 rounded-lg text-xs font-bold transition shadow-sm flex items-center gap-1.5">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>العربية</span>
+                    </button>
+
+                    <a href="#inscription" class="hidden sm:inline-flex gold-gradient hover:opacity-95 text-slate-900 font-bold px-4 py-2 rounded-lg text-xs shadow-sm transition" data-i18n="btn_join">
+                        S'inscrire
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-gradient text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-amber-400 blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-sky-300 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm border border-white/20 px-4 py-1.5 rounded-full text-amber-300 text-xs md:text-sm font-semibold">
+                        <i class="fa-solid fa-award"></i>
+                        <span data-i18n="hero_badge">هيكل تكوين مهني خاص • Centre Agréé N° 12-945-25</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+                        <span class="text-amber-400 block mb-1">CENTRE LE SAVOIR FAIRE CSF</span>
+                        <span data-i18n="hero_title">Formez-vous aux métiers de l'avenir</span>
+                    </h1>
+
+                    <p class="text-blue-100 text-base sm:text-lg max-w-2xl leading-relaxed" data-i18n="hero_desc">
+                        Développez vos compétences pratiques et décrochez un diplôme reconnu en Informatique, Technologie, Artisanat et Langues à La Soukra.
+                    </p>
+
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#inscription" class="gold-gradient text-slate-950 font-bold px-7 py-3.5 rounded-xl shadow-lg hover:shadow-xl transition flex items-center gap-2 text-sm sm:text-base">
+                            <i class="fa-solid fa-pen-to-square"></i>
+                            <span data-i18n="hero_cta_primary">Réserver ma place</span>
+                        </a>
+                        <a href="#formations" class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-7 py-3.5 rounded-xl transition flex items-center gap-2 text-sm sm:text-base">
+                            <i class="fa-solid fa-book-open"></i>
+                            <span data-i18n="hero_cta_secondary">Découvrir nos programmes</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Key Info -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/15 max-w-lg">
+                        <div>
+                            <div class="text-2xl font-extrabold text-amber-400">4</div>
+                            <div class="text-xs text-blue-200" data-i18n="stat_domains">Pôles de formation</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-extrabold text-amber-400">100%</div>
+                            <div class="text-xs text-blue-200" data-i18n="stat_practice">Pratique & Certifié</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-extrabold text-amber-400">La Soukra</div>
+                            <div class="text-xs text-blue-200" data-i18n="stat_location">Résidence Golf Soukra</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Feature Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border border-slate-100">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-600" data-i18n="card_tag">Inscriptions Ouvertes</span>
+                                <h3 class="text-xl font-extrabold text-[#0b3b75]" data-i18n="card_heading">Nos 4 Spécialités Phares</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-blue-50 text-[#0b3b75] flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3.5 mb-6">
+                            <li class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                                <span class="w-9 h-9 rounded-lg bg-blue-600 text-white flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-laptop-code"></i></span>
+                                <div>
+                                    <div class="font-bold text-sm text-slate-900" data-i18n="dom_info">Informatique & Bureautique</div>
+                                    <div class="text-xs text-slate-500" data-i18n="dom_info_sub">Développement, Design, Maintenance</div>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                                <span class="w-9 h-9 rounded-lg bg-sky-500 text-white flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-microchip"></i></span>
+                                <div>
+                                    <div class="font-bold text-sm text-slate-900" data-i18n="dom_tech">Technologie & Réseaux</div>
+                                    <div class="text-xs text-slate-500" data-i18n="dom_tech_sub">Systèmes embarqués, Électricité, Sécurité</div>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                                <span class="w-9 h-9 rounded-lg bg-amber-500 text-white flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-hands-holding-circle"></i></span>
+                                <div>
+                                    <div class="font-bold text-sm text-slate-900" data-i18n="dom_craft">Artisanat & Métiers Manuels</div>
+                                    <div class="text-xs text-slate-500" data-i18n="dom_craft_sub">Création, Pâtisserie, Couture & Déco</div>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
+                                <span class="w-9 h-9 rounded-lg bg-emerald-600 text-white flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-language"></i></span>
+                                <div>
+                                    <div class="font-bold text-sm text-slate-900" data-i18n="dom_lang">Langues Vivantes</div>
+                                    <div class="text-xs text-slate-500" data-i18n="dom_lang_sub">Français, Anglais, Allemand, Italien</div>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <a href="tel:+21653996806" class="w-full py-3 px-4 rounded-xl bg-[#0b3b75] hover:bg-blue-900 text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+                            <i class="fa-solid fa-phone-volume text-amber-400"></i>
+                            <span data-i18n="call_now">Appelez-nous : 53.996.806</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses / Programmes Section -->
+    <section id="formations" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-amber-600 font-bold text-xs uppercase tracking-widest" data-i18n="sec_prog_tag">Catalogue de Formation</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0b3b75] mt-2" data-i18n="sec_prog_title">Nos Programmes & Spécialités</h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base" data-i18n="sec_prog_desc">
+                Choisissez le domaine qui correspond à votre projet professionnel. Formations accélérées ou diplômantes adaptées aux besoins du marché.
+            </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-2.5 mb-10" id="filter-buttons">
+            <button onclick="filterCourses('all')" class="filter-btn active bg-[#0b3b75] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition shadow-sm" data-cat="all" data-i18n="cat_all">Tous les domaines</button>
+            <button onclick="filterCourses('informatique')" class="filter-btn bg-white hover:bg-blue-50 text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition" data-cat="informatique" data-i18n="cat_info">Informatique</button>
+            <button onclick="filterCourses('technologie')" class="filter-btn bg-white hover:bg-blue-50 text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition" data-cat="technologie" data-i18n="cat_tech">Technologie</button>
+            <button onclick="filterCourses('artisanat')" class="filter-btn bg-white hover:bg-blue-50 text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition" data-cat="artisanat" data-i18n="cat_craft">Artisanat</button>
+            <button onclick="filterCourses('langues')" class="filter-btn bg-white hover:bg-blue-50 text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition" data-cat="langues" data-i18n="cat_lang">Langues</button>
+        </div>
+
+        <!-- Courses Grid -->
+        <div id="courses-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Populated dynamically via JS for seamless FR/AR switching -->
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="avantages" class="bg-white py-20 border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-amber-600 font-bold text-xs uppercase tracking-widest" data-i18n="why_tag">Votre Réussite</span>
+                <h2 class="text-3xl font-extrabold text-[#0b3b75] mt-2" data-i18n="why_title">Pourquoi choisir le Centre Le Savoir Faire ?</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blue-100 text-[#0b3b75] flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2" data-i18n="adv1_t">Centre Privé Agréé</h3>
+                    <p class="text-sm text-slate-600" data-i18n="adv1_d">Structure officielle enregistrée sous le numéro 12-945-25 délivrant des attestations reconnues.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2" data-i18n="adv2_t">Approche 100% Pratique</h3>
+                    <p class="text-sm text-slate-600" data-i18n="adv2_d">Ateliers équipés et projets concrets pour maîtriser immédiatement le savoir-faire du métier.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2" data-i18n="adv3_t">Formateurs Experts</h3>
+                    <p class="text-sm text-slate-600" data-i18n="adv3_d">Encadrement personnalisé par des professionnels actifs dans leurs secteurs respectifs.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mb-4">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2" data-i18n="adv4_t">Horaires Flexibles</h3>
+                    <p class="text-sm text-slate-600" data-i18n="adv4_d">Sessions en semaine, cours du soir ou week-end adaptés aux étudiants et salariés.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre-registration & Contact Section -->
+    <section id="inscription" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+            <!-- Form -->
+            <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-slate-100">
+                <div class="mb-6">
+                    <span class="text-amber-600 font-bold text-xs uppercase tracking-widest" data-i18n="form_tag">Inscription en ligne</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0b3b75] mt-1" data-i18n="form_title">Demande de Pré-inscription</h2>
+                    <p class="text-slate-500 text-sm mt-1" data-i18n="form_sub">Remplissez ce formulaire et envoyez votre demande directement sur WhatsApp ou enregistrez-la.</p>
+                </div>
+
+                <form id="registration-form" onsubmit="handleRegistration(event)" class="space-y-4">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_name">Nom et Prénom *</label>
+                            <input type="text" id="fullName" required placeholder="Ex: Ahmed Ben Ali" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0b3b75] focus:ring-2 focus:ring-blue-100 outline-none text-sm transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_phone">Téléphone *</label>
+                            <input type="tel" id="phone" required placeholder="Ex: 53 996 806" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0b3b75] focus:ring-2 focus:ring-blue-100 outline-none text-sm transition">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_email">Email (Optionnel)</label>
+                            <input type="email" id="email" placeholder="exemple@email.com" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0b3b75] focus:ring-2 focus:ring-blue-100 outline-none text-sm transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_level">Niveau d'études</label>
+                            <select id="level" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0b3b75] focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white transition">
+                                <option value="Secondaire">Secondaire / Lycée</option>
+                                <option value="Bac">Baccalauréat</option>
+                                <option value="Universitaire">Universitaire / Diplômé</option>
+                                <option value="Professionnel">Salarié / Reconversion</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_course">Formation souhaitée *</label>
+                        <select id="selectedCourse" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0b3b75] focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white transition">
+                            <option value="Informatique & Développement Web">Informatique & Développement Web</option>
+                            <option value="Bureautique & Gestion Informatisée">Bureautique & Gestion Informatisée</option>
+                            <option value="Technologie, Réseaux & Maintenance">Technologie, Réseaux & Maintenance</option>
+                            <option value="Électricité & Systèmes Automatisés">Électricité & Systèmes Automatisés</option>
+                            <option value="Artisanat, Couture & Création">Artisanat, Couture & Création</option>
+                            <option value="Pâtisserie & Art Culinaire">Pâtisserie & Art Culinaire</option>
+                            <option value="Langues : Français & Anglais">Langues : Français & Anglais</option>
+                            <option value="Langues : Allemand & Italien">Langues : Allemand & Italien</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_msg">Message ou créneau préféré</label>
+                        <textarea id="message" rows="3" placeholder="Ex: Disponible le week-end ou cours du soir..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#0b3b75] focus:ring-2 focus:ring-blue-100 outline-none text-sm transition"></textarea>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-3 pt-1">
+                        <button type="submit" onclick="submitMode = 'whatsapp'" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-4 px-4 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span data-i18n="btn_submit_wa">Envoyer sur WhatsApp</span>
+                        </button>
+                        <button type="submit" onclick="submitMode = 'local'" class="w-full gold-gradient hover:opacity-95 text-slate-950 font-extrabold py-4 px-4 rounded-xl shadow-md transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <i class="fa-solid fa-bookmark"></i>
+                            <span data-i18n="btn_submit">Enregistrer la demande</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Success Alert -->
+                <div id="form-success" class="hidden mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm flex items-start gap-3">
+                    <i class="fa-solid fa-circle-check text-emerald-600 text-lg mt-0.5"></i>
+                    <div>
+                        <p class="font-bold" data-i18n="msg_success_title">Demande enregistrée avec succès !</p>
+                        <p class="text-xs mt-1" data-i18n="msg_success_body">Merci pour votre confiance. L'administration du Centre Le Savoir Faire CSF vous contactera très prochainement.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Info & Map -->
+            <div id="contact" class="lg:col-span-5 space-y-6">
+                <div class="bg-[#0b3b75] text-white rounded-3xl p-8 shadow-xl">
+                    <h3 class="text-xl font-extrabold mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-address-card text-amber-400"></i>
+                        <span data-i18n="contact_title">Informations de Contact</span>
+                    </h3>
+
+                    <div class="space-y-5 text-sm">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-blue-200 text-xs uppercase" data-i18n="c_addr_lbl">Adresse</div>
+                                <div class="font-semibold text-base mt-0.5">Résidence Golf Soukra - La Soukra, Ariana, Tunisie</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-blue-200 text-xs uppercase" data-i18n="c_phone_lbl">Téléphone & WhatsApp</div>
+                                <a href="tel:+21653996806" dir="ltr" class="font-bold text-lg hover:text-amber-300 transition block mt-0.5">53.996.806</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 flex-shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-blue-200 text-xs uppercase">Email</div>
+                                <a href="mailto:contact@savoirfaire.tn" class="font-semibold text-base hover:text-amber-300 transition block mt-0.5">contact@savoirfaire.tn</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 flex-shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-blue-200 text-xs uppercase" data-i18n="c_hours_lbl">Horaires d'ouverture</div>
+                                <div class="font-medium mt-0.5" data-i18n="c_hours_val">Lundi - Samedi : 08h30 à 18h00</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-white/15 flex gap-3">
+                        <a href="https://wa.me/21653996806" target="_blank" class="flex-1 bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3 px-4 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" class="flex-1 bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-4 rounded-xl text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                            <i class="fa-brands fa-facebook text-lg"></i>
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Map Card -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md border border-slate-200">
+                    <iframe
+                        src="https://www.google.com/maps?q=La+Soukra,+Tunisia&output=embed"
+                        class="w-full h-56 border-0"
+                        loading="lazy"
+                        title="Localisation Centre Le Savoir Faire CSF La Soukra">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#062142] text-blue-200 py-10 border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs sm:text-sm">
+            <div class="text-center md:text-start">
+                <span class="font-bold text-white text-base">CENTRE LE SAVOIR FAIRE CSF</span>
+                <p class="text-blue-300 mt-1">Structure Privée de Formation • Agrément N° 12-945-25</p>
+            </div>
+            <div class="text-center md:text-end">
+                <p>Résidence Golf Soukra - La Soukra • Tél : <span dir="ltr">53.996.806</span></p>
+                <p class="text-blue-400 mt-1">© 2026 Centre Le Savoir Faire CSF. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Registrations Modal -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-6 shadow-2xl max-h-[85vh] flex flex-col">
+            <div class="flex justify-between items-center border-b border-slate-100 pb-4">
+                <h3 class="font-extrabold text-lg text-[#0b3b75] flex items-center gap-2">
+                    <i class="fa-solid fa-clipboard-list text-amber-500"></i>
+                    <span data-i18n="modal_title">Demandes de Pré-inscription reçues</span>
+                </h3>
+                <button onclick="closeAdminModal()" class="text-slate-400 hover:text-slate-700 text-xl">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div id="registrations-list" class="py-4 overflow-y-auto space-y-3 flex-1 text-sm">
+                <!-- Populated by JS -->
+            </div>
+
+            <div class="border-t border-slate-100 pt-4 flex justify-between items-center">
+                <button onclick="clearRegistrations()" class="text-xs text-red-600 hover:underline font-semibold" data-i18n="modal_clear">Effacer la liste</button>
+                <button onclick="closeAdminModal()" class="bg-[#0b3b75] text-white px-5 py-2 rounded-lg text-xs font-bold" data-i18n="modal_close">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentLang = 'fr';
+        let currentCategory = 'all';
+        let submitMode = 'whatsapp';
+        const WHATSAPP_NUMBER = '21653996806';
+
+        const coursesData = [
+            {
+                id: 1,
+                cat: 'informatique',
+                icon: 'fa-code',
+                color: 'bg-blue-600',
+                duration_fr: '3 à 6 Mois',
+                duration_ar: '3 إلى 6 أشهر',
+                title_fr: 'Informatique & Développement Web',
+                title_ar: 'الإعلامية وتطوير مواقع الويب',
+                desc_fr: 'Création de sites web modernes, programmation, bases de données et outils numériques professionnels.',
+                desc_ar: 'تصميم وبرمجة مواقع الويب الحديثة، قواعد البيانات والأدوات الرقمية المهنية.'
+            },
+            {
+                id: 2,
+                cat: 'informatique',
+                icon: 'fa-file-excel',
+                color: 'bg-indigo-600',
+                duration_fr: '2 Mois',
+                duration_ar: 'شهران',
+                title_fr: 'Bureautique & Gestion Informatisée',
+                title_ar: 'المكتبيات والتصرف الإعلامي',
+                desc_fr: 'Maîtrise avancée de Word, Excel, PowerPoint et logiciels de gestion administrative et commerciale.',
+                desc_ar: 'إتقان متقدم لبرامج Word و Excel و PowerPoint وبرمجيات التصرف الإداري والتجاري.'
+            },
+            {
+                id: 3,
+                cat: 'technologie',
+                icon: 'fa-microchip',
+                color: 'bg-sky-600',
+                duration_fr: '4 à 6 Mois',
+                duration_ar: '4 إلى 6 أشهر',
+                title_fr: 'Technologie, Réseaux & Maintenance',
+                title_ar: 'التكنولوجيا والشبكات والصيانة',
+                desc_fr: 'Installation de réseaux, maintenance informatique, diagnostic matériel et systèmes de sécurité.',
+                desc_ar: 'تركيب الشبكات، صيانة الحواسيب، تشخيص الأعطال وأنظمة المراقبة والحماية.'
+            },
+            {
+                id: 4,
+                cat: 'technologie',
+                icon: 'fa-bolt',
+                color: 'bg-cyan-600',
+                duration_fr: '3 à 6 Mois',
+                duration_ar: '3 إلى 6 أشهر',
+                title_fr: 'Électricité & Systèmes Automatisés',
+                title_ar: 'الكهرباء والأنظمة الآلية',
+                desc_fr: 'Câblage électrique bâtiment et industriel, schémas électriques et initiation aux automates.',
+                desc_ar: 'التركيبات الكهربائية المنزلية والصناعية، قراءة المخططات ومبادئ التحكم الآلي.'
+            },
+            {
+                id: 5,
+                cat: 'artisanat',
+                icon: 'fa-scissors',
+                color: 'bg-amber-500',
+                duration_fr: '3 à 6 Mois',
+                duration_ar: '3 إلى 6 أشهر',
+                title_fr: 'Artisanat, Couture & Création',
+                title_ar: 'الحرف التقليدية والخياطة والإبداع',
+                desc_fr: 'Techniques de coupe et couture, broderie, décoration artisanale et lancement de projet personnel.',
+                desc_ar: 'تقنيات التفصيل والخياطة، الطرز، الديكور الحرفي ومرافقة بعث المشاريع الخاصة.'
+            },
+            {
+                id: 6,
+                cat: 'langues',
+                icon: 'fa-comments',
+                color: 'bg-emerald-600',
+                duration_fr: 'Niveaux A1 à C1',
+                duration_ar: 'المستويات A1 إلى C1',
+                title_fr: 'Langues : Français, Anglais & Allemand',
+                title_ar: 'اللغات الحية: الفرنسية، الإنجليزية والألمانية',
+                desc_fr: 'Communication orale et écrite, préparation aux entretiens professionnels et certifications.',
+                desc_ar: 'التواصل الشفوي والكتابي، التحضير للمقابلات المهنية والشهادات المعتمدة.'
+            }
+        ];
+
+        const translations = {
+            fr: {
+                top_address: "Résidence Golf Soukra - La Soukra",
+                brand_subtitle: "Structure Privée de Formation",
+                nav_home: "Accueil",
+                nav_courses: "Formations",
+                nav_about: "Pourquoi CSF ?",
+                nav_register: "Pré-inscription",
+                nav_contact: "Contact",
+                btn_registrations: "Inscriptions",
+                btn_join: "S'inscrire",
+                hero_badge: "Structure Privée de Formation • Agrément N° 12-945-25",
+                hero_title: "Formez-vous aux métiers de l'avenir",
+                hero_desc: "Développez vos compétences pratiques et décrochez une attestation reconnue en Informatique, Technologie, Artisanat et Langues à La Soukra.",
+                hero_cta_primary: "Réserver ma place",
+                hero_cta_secondary: "Découvrir nos programmes",
+                stat_domains: "Pôles de formation",
+                stat_practice: "Pratique & Certifié",
+                stat_location: "Résidence Golf Soukra",
+                card_tag: "Inscriptions Ouvertes",
+                card_heading: "Nos 4 Spécialités Phares",
+                dom_info: "Informatique & Bureautique",
+                dom_info_sub: "Développement, Design, Maintenance",
+                dom_tech: "Technologie & Réseaux",
+                dom_tech_sub: "Systèmes, Électricité, Sécurité",
+                dom_craft: "Artisanat & Métiers Manuels",
+                dom_craft_sub: "Création, Couture, Pâtisserie & Déco",
+                dom_lang: "Langues Vivantes",
+                dom_lang_sub: "Français, Anglais, Allemand, Italien",
+                call_now: "Appelez-nous : 53.996.806",
+                sec_prog_tag: "Catalogue de Formation",
+                sec_prog_title: "Nos Programmes & Spécialités",
+                sec_prog_desc: "Choisissez le domaine qui correspond à votre projet professionnel. Formations accélérées ou diplômantes adaptées aux besoins du marché.",
+                cat_all: "Tous les domaines",
+                cat_info: "Informatique",
+                cat_tech: "Technologie",
+                cat_craft: "Artisanat",
+                cat_lang: "Langues",
+                why_tag: "Votre Réussite",
+                why_title: "Pourquoi choisir le Centre Le Savoir Faire ?",
+                adv1_t: "Centre Privé Agréé",
+                adv1_d: "Structure officielle enregistrée sous le numéro 12-945-25 délivrant des attestations reconnues.",
+                adv2_t: "Approche 100% Pratique",
+                adv2_d: "Ateliers équipés et projets concrets pour maîtriser immédiatement le savoir-faire du métier.",
+                adv3_t: "Formateurs Experts",
+                adv3_d: "Encadrement personnalisé par des professionnels actifs dans leurs secteurs respectifs.",
+                adv4_t: "Horaires Flexibles",
+                adv4_d: "Sessions en semaine, cours du soir ou week-end adaptés aux étudiants et salariés.",
+                form_tag: "Inscription en ligne",
+                form_title: "Demande de Pré-inscription",
+                form_sub: "Remplissez ce formulaire et envoyez votre demande directement sur WhatsApp ou enregistrez-la.",
+                lbl_name: "Nom et Prénom *",
+                lbl_phone: "Téléphone *",
+                lbl_email: "Email (Optionnel)",
+                lbl_level: "Niveau d'études",
+                lbl_course: "Formation souhaitée *",
+                lbl_msg: "Message ou créneau préféré",
+                btn_submit_wa: "Envoyer sur WhatsApp",
+                btn_submit: "Enregistrer la demande",
+                msg_success_title: "Demande traitée avec succès !",
+                msg_success_body: "Merci pour votre confiance. L'administration du Centre Le Savoir Faire CSF vous contactera très prochainement.",
+                contact_title: "Informations de Contact",
+                c_addr_lbl: "Adresse",
+                c_phone_lbl: "Téléphone & WhatsApp",
+                c_hours_lbl: "Horaires d'ouverture",
+                c_hours_val: "Lundi - Samedi : 08h30 à 18h00",
+                modal_title: "Demandes de Pré-inscription reçues",
+                modal_clear: "Effacer la liste",
+                modal_close: "Fermer",
+                choose_btn: "S'inscrire à ce cours"
+            },
+            ar: {
+                top_address: "إقامة قولف سكرة - سكرة، أريانة",
+                brand_subtitle: "هيكل تكوين مهني خاص",
+                nav_home: "الرئيسية",
+                nav_courses: "التكوينات",
+                nav_about: "لماذا مركزنا؟",
+                nav_register: "التسجيل الأولي",
+                nav_contact: "اتصل بنا",
+                btn_registrations: "المسجلون",
+                btn_join: "سجّل الآن",
+                hero_badge: "هيكل تكوين مهني خاص • ترخيص عدد 12-945-25",
+                hero_title: "تكوّن في مهن المستقبل",
+                hero_desc: "طوّر مهاراتك التطبيقية وتحصل على شهادة معترف بها في الإعلامية، التكنولوجيا، الحرف واللغات في سكرة.",
+                hero_cta_primary: "احجز مقعدك الآن",
+                hero_cta_secondary: "اكتشف برامجنا",
+                stat_domains: "مجالات تكوين",
+                stat_practice: "تطبيقي ومعتمد",
+                stat_location: "إقامة قولف سكرة",
+                card_tag: "التسجيل مفتوح",
+                card_heading: "تخصصاتنا الأربعة الرئيسية",
+                dom_info: "الإعلامية والمكتبيات",
+                dom_info_sub: "البرمجة، التصميم، الصيانة",
+                dom_tech: "التكنولوجيا والشبكات",
+                dom_tech_sub: "الأنظمة، الكهرباء، أنظمة الحماية",
+                dom_craft: "الحرف والمهن اليدوية",
+                dom_craft_sub: "الخياطة، الإبداع، المرطبات والديكور",
+                dom_lang: "اللغات الحية",
+                dom_lang_sub: "الفرنسية، الإنجليزية، الألمانية، الإيطالية",
+                call_now: "اتصل بنا : 53.996.806",
+                sec_prog_tag: "دليل التكوين",
+                sec_prog_title: "برامجنا وتخصصاتنا",
+                sec_prog_desc: "اختر المجال الذي يناسب مشروعك المهني. دورات تكوينية مسرّعة أو مؤهلة تتماشى مع متطلبات سوق الشغل.",
+                cat_all: "كل المجالات",
+                cat_info: "الإعلامية",
+                cat_tech: "التكنولوجيا",
+                cat_craft: "الحرف",
+                cat_lang: "اللغات",
+                why_tag: "نجاحك يهمنا",
+                why_title: "لماذا تختار مركز Le Savoir Faire CSF؟",
+                adv1_t: "مركز خاص مرخص",
+                adv1_d: "هيكل تكوين رسمي مسجل تحت عدد 12-945-25 يمنح شهادات معترف بها.",
+                adv2_t: "تكوين تطبيقي 100%",
+                adv2_d: "ورشات مجهزة ومشاريع تطبيقية لاكتساب المهارات المهنية الفعلية.",
+                adv3_t: "مكونون ذوو خبرة",
+                adv3_d: "تأطير شخصي من طرف مختصين ومهنيين في مجالاتهم.",
+                adv4_t: "أوقات مرنة",
+                adv4_d: "حصص أسبوعية، مسائية أو في عطلة نهاية الأسبوع تناسب الطلبة والموظفين.",
+                form_tag: "التسجيل عن بعد",
+                form_title: "استمارة التسجيل الأولي",
+                form_sub: "املأ هذه الاستمارة وأرسل طلبك مباشرة عبر الواتساب أو احفظه في القائمة.",
+                lbl_name: "الاسم واللقب *",
+                lbl_phone: "رقم الهاتف *",
+                lbl_email: "البريد الإلكتروني (اختياري)",
+                lbl_level: "المستوى الدراسي",
+                lbl_course: "التكوين المطلوب *",
+                lbl_msg: "ملاحظات أو التوقيت المناسب",
+                btn_submit_wa: "إرسال عبر واتساب",
+                btn_submit: "حفظ الطلب في القائمة",
+                msg_success_title: "تم معالجة طلبك بنجاح!",
+                msg_success_body: "شكراً لثقتكم. ستتصل بكم إدارة مركز Le Savoir Faire CSF في أقرب وقت.",
+                contact_title: "معلومات التواصل",
+                c_addr_lbl: "العنوان",
+                c_phone_lbl: "الهاتف والواتساب",
+                c_hours_lbl: "أوقات العمل",
+                c_hours_val: "الإثنين - السبت : 08:30 إلى 18:00",
+                modal_title: "قائمة طلبات التسجيل الأولي",
+                modal_clear: "مسح القائمة",
+                modal_close: "إغلاق",
+                choose_btn: "التسجيل في هذه الدورة"
+            }
+        };
+
+        function renderCourses() {
+            const grid = document.getElementById('courses-grid');
+            const filtered = currentCategory === 'all'
+                ? coursesData
+                : coursesData.filter(c => c.cat === currentCategory);
+
+            grid.innerHTML = filtered.map(c => {
+                const title = currentLang === 'fr' ? c.title_fr : c.title_ar;
+                const desc = currentLang === 'fr' ? c.desc_fr : c.desc_ar;
+                const duration = currentLang === 'fr' ? c.duration_fr : c.duration_ar;
+                const btnText = translations[currentLang].choose_btn;
+
+                return `
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="w-12 h-12 rounded-xl ${c.color} text-white flex items-center justify-center text-xl shadow-sm">
+                                    <i class="fa-solid ${c.icon}"></i>
+                                </div>
+                                <span class="text-xs font-bold bg-slate-100 text-slate-700 px-3 py-1 rounded-full">
+                                    <i class="fa-regular fa-clock text-amber-500 me-1"></i>${duration}
+                                </span>
+                            </div>
+                            <h3 class="font-extrabold text-lg text-[#0b3b75] mb-2">${title}</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6">${desc}</p>
+                        </div>
+                        <button onclick="selectCourseAndScroll('${c.title_fr.replace(/'/g, "\'")}')" class="w-full py-2.5 px-4 rounded-xl bg-blue-50 hover:bg-[#0b3b75] text-[#0b3b75] hover:text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <span>${btnText}</span>
+                            <i class="fa-solid fa-arrow-${currentLang === 'fr' ? 'right' : 'left'}"></i>
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function filterCourses(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = 'filter-btn active bg-[#0b3b75] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition shadow-sm';
+                } else {
+                    btn.className = 'filter-btn bg-white hover:bg-blue-50 text-slate-700 border border-slate-200 px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition';
+                }
+            });
+            renderCourses();
+        }
+
+        function selectCourseAndScroll(courseTitle) {
+            const select = document.getElementById('selectedCourse');
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value.includes(courseTitle.split(' ')[0])) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('inscription').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'fr' ? 'ar' : 'fr';
+            const html = document.documentElement;
+            html.setAttribute('lang', currentLang);
+            html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+            document.getElementById('lang-btn').querySelector('span').textContent = currentLang === 'fr' ? 'العربية' : 'Français';
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.textContent = translations[currentLang][key];
+                }
+            });
+
+            renderCourses();
+        }
+
+        function getRegistrations() {
+            return JSON.parse(localStorage.getItem('csf_registrations') || '[]');
+        }
+
+        function updateRegBadge() {
+            document.getElementById('reg-count').textContent = getRegistrations().length;
+        }
+
+        function buildWhatsAppMessage(entry) {
+            return [
+                "طلب تسجيل أولي - Centre Le Savoir Faire CSF",
+                "الاسم واللقب: " + entry.name,
+                "الهاتف: " + entry.phone,
+                entry.email ? "البريد الإلكتروني: " + entry.email : null,
+                "المستوى الدراسي: " + entry.level,
+                "التكوين المطلوب: " + entry.course,
+                entry.message ? "ملاحظات: " + entry.message : null
+            ].filter(Boolean).join("
+");
+        }
+
+        function handleRegistration(e) {
+            e.preventDefault();
+            const entry = {
+                id: Date.now(),
+                name: document.getElementById('fullName').value.trim(),
+                phone: document.getElementById('phone').value.trim(),
+                email: document.getElementById('email').value.trim(),
+                level: document.getElementById('level').value,
+                course: document.getElementById('selectedCourse').value,
+                message: document.getElementById('message').value.trim(),
+                date: new Date().toLocaleString('fr-TN')
+            };
+
+            const list = getRegistrations();
+            list.unshift(entry);
+            localStorage.setItem('csf_registrations', JSON.stringify(list));
+
+            updateRegBadge();
+            document.getElementById('registration-form').reset();
+            const successBox = document.getElementById('form-success');
+            successBox.classList.remove('hidden');
+            setTimeout(() => successBox.classList.add('hidden'), 6000);
+
+            if (submitMode === 'whatsapp') {
+                const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildWhatsAppMessage(entry))}`;
+                window.open(waUrl, '_blank', 'noopener,noreferrer');
+            }
+        }
+
+        function openAdminModal() {
+            const list = getRegistrations();
+            const container = document.getElementById('registrations-list');
+
+            if (list.length === 0) {
+                container.innerHTML = `<p class="text-center text-slate-400 py-8">${currentLang === 'fr' ? 'Aucune demande enregistrée pour le moment.' : 'لا توجد طلبات تسجيل حالياً.'}</p>`;
+            } else {
+                container.innerHTML = list.map(item => `
+                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row justify-between gap-2">
+                        <div>
+                            <div class="font-bold text-[#0b3b75]">${item.name} <span class="text-xs font-normal text-slate-500">(${item.level})</span></div>
+                            <div class="text-xs font-semibold text-amber-700 mt-0.5">${item.course}</div>
+                            ${item.message ? `<div class="text-xs text-slate-600 mt-1 italic">"${item.message}"</div>` : ''}
+                        </div>
+                        <div class="sm:text-end text-xs">
+                            <a href="tel:${item.phone}" class="font-bold text-slate-800 hover:text-blue-700 block" dir="ltr">${item.phone}</a>
+                            <span class="text-slate-400 text-[11px]">${item.date}</span>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            document.getElementById('admin-modal').classList.remove('hidden');
+        }
+
+        function closeAdminModal() {
+            document.getElementById('admin-modal').classList.add('hidden');
+        }
+
+        function clearRegistrations() {
+            localStorage.removeItem('csf_registrations');
+            updateRegBadge();
+            openAdminModal();
+        }
+
+        // Init
+        renderCourses();
+        updateRegBadge();
+    </script>
+</body>
+</html>
